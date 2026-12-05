@@ -14,6 +14,7 @@
   5. Ejercicios cortos para reforzar.
   6. Actualizar este archivo y hacer commit + push.
 - Guardar **después de cada bloque**, no solo al final.
+- El usuario habla por voz (dictado): el romaji o las palabras raras pueden ser errores de transcripción, no suyos. Ver `CLAUDE.md`.
 - Ramas: este archivo vive en la rama principal (`main`). Si no se puede pushear a `main`, usar `claude/japanese-conversation-project-v1hydp` y avisar al usuario.
 
 ## Nivel actual
@@ -48,7 +49,7 @@
 - **それも** (2.ª vez) usado como «y además»; usar `それから` / `そして`.
 - **思い出す**: dijo `〜旅行と思い出します`; «recordar» lleva を: `素晴らしい旅行を思い出します`; «creo que fue» es `〜だったと思います`; simple: `本当に素晴らしい旅行でした`.
 - **Cerrar frases enumerando**: `冬の食べ物を食べたラーメンと…` → `冬の食べ物を食べました。ラーメンやセブンイレブンの食べ物です。`
-- **Romaji**: varias respuestas llegaron en romaji (posible dictado por voz o teclado). Regla del proyecto: furigana, no romaji; pedir kana/kanji.
+- **Romaji = dictado por voz**: el usuario graba con la voz y a veces el sistema devuelve romaji o palabras mal reconocidas. No es un error suyo (ver `CLAUDE.md`). Algunos errores de arriba pueden ser de transcripción: `コード` por `古道`, `Kankyo` por `観光`, `友どち`.
 - **選べなければならない** (error repetido, ver 行けなければ): `選べなければなりません`; correcto `選ばなければなりませんでした` (verbo en forma ない → なければ; `選べる` = poder elegir).
 - **に vs で con destino** (repetido): `ディズニーランドで行って` → `ディズニーランドに行って`.
 - **ある vs いる**: `大仏がいた`, `神社がいた` → `ありました` (objetos/lugares = ある; personas/animales = いる).
