@@ -132,7 +132,7 @@
 
 - Repasar を (objeto) y ちょうど vs ちょっと. Bloque 1 resuelto (を y ちょうど bien). Reforzar frases completas con verbo en 〜て.
 - Bloque 2: ejercicios 1-4 todos correctos (と, 勉強しなければなりません, 夜に, スーパーに行かなければなりません).
-- Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios: 1) Kamakura について (usó 〜たことがある, bien la forma; falta について; en romaji); 3) それから ✅ (熊野古道を歩きたいです。それから京都にも行きたいです; dictado: `熊の行動` = 熊野古道 mal transcrito); pendiente: 2) orden de 一番行きたいところは熊野です. Reforzar: いる/ある, pasado de なければならない.
+- Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios: 1) Kamakura について (usó 〜たことがある, bien la forma; falta について; en romaji); 3) それから ✅ (熊野古道を歩きたいです。それから京都にも行きたいです; dictado: `熊の行動` = 熊野古道 mal transcrito); 2) orden 一番行きたいところは熊野です ✅ (llegó en romaji por dictado). Bloque 4 completo. Bloque 5: comida (pregunta: comida japonesa favorita y por qué). Pendiente de respuesta. Reforzar: いる/ある, pasado de なければならない.
 
 ## Historial de sesiones
 
@@ -147,3 +147,4 @@
 - 2026-11-15 — Bloque 4 (viajes futuros): bien 〜たい, 人気がある, 熊野古道と言います, 歩きたい. A reforzar: sin の tras verbo, orden de la frase relativa, について, それも→それから.
 - 2026-12-05 — Nueva sesión (contenedor nuevo, repo en sincronía con main). Ejercicio 1 del bloque 4 respondido en romaji, con 〜たことがある; faltan los ejercicios 2 y 3.
 - 2026-12-05 — Ejercicio 3 del bloque 4 correcto (それから). Queda el 2.
+- 2026-12-05 — Bloque 4 completo (ejercicios 1-3 correctos). Arranca bloque 5: comida.
