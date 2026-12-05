@@ -64,6 +64,7 @@
 - **について**: dijo `熊野古道のことを読みました`; para «leer sobre» usar `〜について読みました`.
 - **それも** (3.ª vez, ya recurrente): usado como «y además»; usar `それから` / `そして` / `あと`.
 - **Posición de 本当に**: `鎌倉本当も` → `鎌倉にも本当にまた行きたいです`.
+- **について** (ejercicio): respondió `鎌倉を読んだことがある` (en romaji); la estructura 〜たことがある (experiencia) está bien, pero falta `について`: `鎌倉について読んだことがあります`.
 - Tendencia: `今日の朝` → más natural `今朝（けさ）`.
 
 ## Vocabulario nuevo
@@ -81,6 +82,7 @@
 | 午後 | ごご | tarde (PM) | 2026-11-05 |
 | 特に | とくに | especialmente | 2026-11-05 |
 | 〜ので | 〜ので | porque / ya que | 2026-11-05 |
+| 〜たことがある | 〜たことがある | haber hecho algo alguna vez | 2026-12-05 |
 | 熊野古道 | くまのこどう | Kumano Kodo (ruta de peregrinación) | 2026-11-15 |
 | 有名 | ゆうめい | famoso | 2026-11-15 |
 | 最近 | さいきん | últimamente | 2026-11-15 |
@@ -125,7 +127,7 @@
 
 - Repasar を (objeto) y ちょうど vs ちょっと. Bloque 1 resuelto (を y ちょうど bien). Reforzar frases completas con verbo en 〜て.
 - Bloque 2: ejercicios 1-4 todos correctos (と, 勉強しなければなりません, 夜に, スーパーに行かなければなりません).
-- Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios pendientes: 〜について, orden de 一番行きたいところは…, それから. Reforzar: いる/ある, pasado de なければならない.
+- Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios: 1) Kamakura について (usó 〜たことがある, bien la forma; falta について; en romaji); pendientes: 2) orden de 一番行きたいところは熊野です, 3) それから. Reforzar: いる/ある, pasado de なければならない.
 
 ## Historial de sesiones
 
@@ -138,3 +140,4 @@
 - 2026-11-14 — Bloque 3 (Kamakura): párrafo largo todo en japonés; errores nuevos: ある/いる, 近いな, 外/他, 選べなければ (repetido), に/で destino.
 - 2026-11-14 — Ejercicios Kamakura: 1/3 perfecto (2023年に一人で…), 1 casi (falta el pasado), 1 a repasar (いる/ある con animales).
 - 2026-11-15 — Bloque 4 (viajes futuros): bien 〜たい, 人気がある, 熊野古道と言います, 歩きたい. A reforzar: sin の tras verbo, orden de la frase relativa, について, それも→それから.
+- 2026-12-05 — Nueva sesión (contenedor nuevo, repo en sincronía con main). Ejercicio 1 del bloque 4 respondido en romaji, con 〜たことがある; faltan los ejercicios 2 y 3.
