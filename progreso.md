@@ -66,6 +66,10 @@
 - **それも** (3.ª vez, ya recurrente): usado como «y además»; usar `それから` / `そして` / `あと`.
 - **Posición de 本当に**: `鎌倉本当も` → `鎌倉にも本当にまた行きたいです`.
 - **について** (ejercicio): respondió `鎌倉を読んだことがある` (en romaji); la estructura 〜たことがある (experiencia) está bien, pero falta `について`: `鎌倉について読んだことがあります`.
+- **い-adjetivo + な** (error repetido, ver `近いな町`): dijo `寒いな天気`; correcto `寒い天気` (い-adj va directo; los な-adj sí llevan な: `静かな町`).
+- **Pasado de い-adjetivos**: dijo `美味しくなります` para contar la experiencia del viaje; correcto `美味しかったです` (い → かった).
+- **〜たとき vs 〜たことがある**: dijo `旅行したことがありました`; para «cuando viajé» es `旅行したとき`.
+- **天気がある**: `寒いな天気があること`; natural `とても寒かったです` / `寒い日が多かったです`.
 - Tendencia: `今日の朝` → más natural `今朝（けさ）`.
 
 ## Notas de pronunciación (posibles, por dictado)
@@ -87,6 +91,10 @@
 | 午後 | ごご | tarde (PM) | 2026-11-05 |
 | 特に | とくに | especialmente | 2026-11-05 |
 | 〜ので | 〜ので | porque / ya que | 2026-11-05 |
+| 寒い | さむい | frío (clima) | 2026-12-05 |
+| 天気 | てんき | clima, tiempo | 2026-12-05 |
+| 美味しい | おいしい | rico, sabroso | 2026-12-05 |
+| 〜とき | 〜とき | cuando… | 2026-12-05 |
 | 〜たことがある | 〜たことがある | haber hecho algo alguna vez | 2026-12-05 |
 | 熊野古道 | くまのこどう | Kumano Kodo (ruta de peregrinación) | 2026-11-15 |
 | 有名 | ゆうめい | famoso | 2026-11-15 |
@@ -132,7 +140,7 @@
 
 - Repasar を (objeto) y ちょうど vs ちょっと. Bloque 1 resuelto (を y ちょうど bien). Reforzar frases completas con verbo en 〜て.
 - Bloque 2: ejercicios 1-4 todos correctos (と, 勉強しなければなりません, 夜に, スーパーに行かなければなりません).
-- Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios: 1) Kamakura について (usó 〜たことがある, bien la forma; falta について; en romaji); 3) それから ✅ (熊野古道を歩きたいです。それから京都にも行きたいです; dictado: `熊の行動` = 熊野古道 mal transcrito); 2) orden 一番行きたいところは熊野です ✅ (llegó en romaji por dictado). Bloque 4 completo. Bloque 5: comida (pregunta: comida japonesa favorita y por qué). Pendiente de respuesta. Reforzar: いる/ある, pasado de なければならない.
+- Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios: 1) Kamakura について (usó 〜たことがある, bien la forma; falta について; en romaji); 3) それから ✅ (熊野古道を歩きたいです。それから京都にも行きたいです; dictado: `熊の行動` = 熊野古道 mal transcrito); 2) orden 一番行きたいところは熊野です ✅ (llegó en romaji por dictado). Bloque 4 completo. Bloque 5: comida (pregunta: comida japonesa favorita y por qué). Respondió: 一番好きな食べ物はラーメンです ✅ (冬の旅行, frío, ramen). Ejercicios pendientes: pasado de い-adj (寒かった/美味しかった), い vs な-adj, 〜たとき. Reforzar: いる/ある, pasado de なければならない.
 
 ## Historial de sesiones
 
@@ -148,3 +156,4 @@
 - 2026-12-05 — Nueva sesión (contenedor nuevo, repo en sincronía con main). Ejercicio 1 del bloque 4 respondido en romaji, con 〜たことがある; faltan los ejercicios 2 y 3.
 - 2026-12-05 — Ejercicio 3 del bloque 4 correcto (それから). Queda el 2.
 - 2026-12-05 — Bloque 4 completo (ejercicios 1-3 correctos). Arranca bloque 5: comida.
+- 2026-12-05 — Bloque 5 (comida): bien 一番好きな食べ物はラーメンです. A reforzar: い-adj sin な (2.ª vez), pasado de い-adj, 〜たとき.
