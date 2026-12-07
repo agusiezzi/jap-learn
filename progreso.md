@@ -138,6 +138,8 @@
 
 ## Para la próxima vez
 
+- Bloque 6 en curso: viaje reciente a EE. UU. (preparar relato para la clase con la sensei). Al terminar, dar una versión corregida lista para decir en clase.
+- Pendientes en pausa (bloque 5): pasado de い-adj (寒かった/美味しかった), い vs な-adj, 〜たとき.
 - Repasar を (objeto) y ちょうど vs ちょっと. Bloque 1 resuelto (を y ちょうど bien). Reforzar frases completas con verbo en 〜て.
 - Bloque 2: ejercicios 1-4 todos correctos (と, 勉強しなければなりません, 夜に, スーパーに行かなければなりません).
 - Bloque 3: tenis + viaje a Japón. Ejercicios del bloque 3 resueltos (に con 〜前, 週に3回, そして). Pendientes: 〜から〜まで, 年 en fechas (una respuesta llegó en romaji, posible dictado/teclado; después reescribió en japonés). Contó el viaje de 2018 (Tokio, Osaka, Kioto, Hokkaido, Hiroshima, Nagasaki; invierno, Japan Rail Pass). Contó por qué Kamakura fue lo mejor (fue solo a ver el Gran Buda y santuarios mientras su amigo iba a Disneylandia). Ejercicios resueltos: 2023年に一人で鎌倉に行った ✅; 勉強しなければならない (falta el pasado: ならなかった/なりませんでした); 犬が*ある* ✗ (犬はいる). Bloque 4 (viajes futuros): quiere volver a Japón, ir a Kumano Kodo, y repetir Tokio, Kioto y Kamakura. Ejercicios: 1) Kamakura について (usó 〜たことがある, bien la forma; falta について; en romaji); 3) それから ✅ (熊野古道を歩きたいです。それから京都にも行きたいです; dictado: `熊の行動` = 熊野古道 mal transcrito); 2) orden 一番行きたいところは熊野です ✅ (llegó en romaji por dictado). Bloque 4 completo. Bloque 5: comida (pregunta: comida japonesa favorita y por qué). Respondió: 一番好きな食べ物はラーメンです ✅ (冬の旅行, frío, ramen). Ejercicios pendientes: pasado de い-adj (寒かった/美味しかった), い vs な-adj, 〜たとき. Reforzar: いる/ある, pasado de なければならない.
@@ -157,3 +159,4 @@
 - 2026-12-05 — Ejercicio 3 del bloque 4 correcto (それから). Queda el 2.
 - 2026-12-05 — Bloque 4 completo (ejercicios 1-3 correctos). Arranca bloque 5: comida.
 - 2026-12-05 — Bloque 5 (comida): bien 一番好きな食べ物はラーメンです. A reforzar: い-adj sin な (2.ª vez), pasado de い-adj, 〜たとき.
+- 2026-12-07 — Ejercicios del bloque 5 en pausa (pedidos por el usuario; los hará después). Bloque 6: viaje reciente a Estados Unidos, para contárselo a la sensei en clase hoy.
