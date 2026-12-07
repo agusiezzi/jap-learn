@@ -80,10 +80,18 @@
 - **それも / もう** (error recurrente, 5.ª vez): usados como «y además / también»; usar `それから` o poner `も` en el sustantivo: `アイスホッケーも見ました`.
 - **Compuestos con の**: `アメリカンのフットボール` → `アメリカンフットボール`.
 - **借りる / 泊まる**: `RVバンを取って` → `キャンピングカーを借りて`; `キャンピングに住んでいました` → `キャンピングカーで泊まりました` (住む = vivir; 泊まる = hospedarse).
+- **い-adj + な (3.ª vez)**: `高いなレベルな試合`; correcto `レベルの高い試合` (レベル es sustantivo → の; 高い sin な). Patrón fijo: い-adj nunca lleva な.
+- **い-adj sin い**: `一番強のチーム` → `一番強いチーム`.
+- **だと思う**: `いい試合と思った` → `いい試合だと思いました`.
+- **それも (6.ª vez)**: ahora como «además»; usar `それに` / `しかも`.
+- **太い vs 太る**: `太いになれる食べ物` → `太りやすい食べ物`; `太いになりました` → `太りました` (太い = grueso, 太る = engordar).
+- **取る (2.ª vez mal usado)**: `3キロを取った` → `3キロ太りました` (antes `RVバンを取って` → 借りて). 取る = «tomar/agarrar»; no se usa para alquilar ni ganar peso.
+- **Pasado de い-adj**: `美味しいけど` → `美味しかったけど`.
 - Tendencia: `今日の朝` → más natural `今朝（けさ）`.
 
 ## Notas de pronunciación (posibles, por dictado)
 
+- `スプールス` por `スパーズ` (Spurs) y `フィリチースティック` por `フィリーチーズステーキ`: probablemente transcripción, no cuenta como error.
 - 古道 (こどう) se transcribió dos veces mal: `コード` y `熊の行動`. Posible causa: vocales largas. 古道 = こ・どう (la primera o corta, la segunda larga); 行動 = こうどう (ambas largas). No se sabe si es pronunciación o el sistema; practicar el ritmo corto-largo.
 
 ## Vocabulario nuevo
@@ -101,6 +109,14 @@
 | 午後 | ごご | tarde (PM) | 2026-11-05 |
 | 特に | とくに | especialmente | 2026-11-05 |
 | 〜ので | 〜ので | porque / ya que | 2026-11-05 |
+| 〜対〜 | 〜たい〜 | … contra … | 2026-12-07 |
+| それに | それに | además, y encima | 2026-12-07 |
+| しかも | しかも | y encima, es más | 2026-12-07 |
+| 太る | ふとる | engordar | 2026-12-07 |
+| 太りやすい | ふとりやすい | que engorda fácil | 2026-12-07 |
+| 大切な | たいせつな | importante, valioso | 2026-12-07 |
+| レベルが高い | レベルがたかい | de alto nivel | 2026-12-07 |
+| びっくりする | びっくりする | sorprenderse | 2026-12-07 |
 | 目的 | もくてき | objetivo, propósito | 2026-12-07 |
 | 1つ目 / 2つ目 | ひとつめ / ふたつめ | el primero / el segundo | 2026-12-07 |
 | 借りる | かりる | alquilar, pedir prestado | 2026-12-07 |
@@ -152,6 +168,7 @@
 - Planes del día: oficina, volver a la tarde, clase de tenis (2026-11-05).
 - Tenis: empezó hace 3 años, juega ~2 veces por semana (2026-11-05).
 - Viaje a Japón: enero–febrero de 2018 y otro viaje en 2022 (2026-11-05).
+- Texas, partidos: Lakers vs Spurs (NBA Cup), comida (hot dogs, hamburguesas, Philly cheesesteak), subió 3 kg (2026-12-07).
 - Texas, objetivos del viaje: ver a la familia y ver deportes (básquet lo más divertido, fútbol americano, hockey sobre hielo); viaje en autocaravana con la familia (2026-12-07).
 - Viaje reciente a EE. UU. (Texas: Dallas, San Antonio, Houston), del 30 de octubre al 10 de noviembre (2026-12-07).
 - Viaje futuro: quiere volver a Japón, caminar el Kumano Kodo; también Tokio, Kioto y Kamakura (2026-11-15).
@@ -184,3 +201,4 @@
 - 2026-12-07 — Ejercicios del bloque 5 en pausa (pedidos por el usuario; los hará después). Bloque 6: viaje reciente a Estados Unidos, para contárselo a la sensei en clase hoy.
 - 2026-12-07 — Bloque 6 (viaje a Texas): contó destino y fechas. Bien: から〜まで, と para listar ciudades, に destino, 楽しかったです. A reforzar: 楽しいでした→楽しかったです, contador 3つの町, fechas sin の.
 - 2026-12-07 — Bloque 6, ronda 2: objetivos del viaje, deportes y autocaravana. A reforzar: それも→それから/も, 借りる/泊まる, 〜ことでした, cantidad sin が.
+- 2026-12-07 — Bloque 6, ronda 3: partidos de la NBA y comida en Texas. Acierto: 2つの試合, レイカーズ対〜, 大切な, けど. Prioridad: い-adj sin な (3.ª vez), それも→それに, 取る mal usado (2.ª vez), 太る.
