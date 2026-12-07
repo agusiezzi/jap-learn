@@ -70,6 +70,10 @@
 - **Pasado de い-adjetivos**: dijo `美味しくなります` para contar la experiencia del viaje; correcto `美味しかったです` (い → かった).
 - **〜たとき vs 〜たことがある**: dijo `旅行したことがありました`; para «cuando viajé» es `旅行したとき`.
 - **天気がある**: `寒いな天気があること`; natural `とても寒かったです` / `寒い日が多かったです`.
+- **い-adj + でした** (relacionado con el pasado de い-adj): dijo `楽しいでした`; correcto `楽しかったです` (lo dijo bien en la frase siguiente).
+- **Contador de ciudades**: dijo `3町で見ました`; correcto `3つの町に行きました` / `3つの町を回りました`.
+- **Fechas con の**: dijo `10月の30日から11月の10日まで`; correcto `10月30日から11月10日まで` (sin の; 10日 = とおか).
+- **少しところ**: correcto `少ししか見ませんでした` o `少しのところ`; usó `見たことがある` (experiencia general) para algo concreto: usar `見ました`.
 - Tendencia: `今日の朝` → más natural `今朝（けさ）`.
 
 ## Notas de pronunciación (posibles, por dictado)
@@ -91,6 +95,10 @@
 | 午後 | ごご | tarde (PM) | 2026-11-05 |
 | 特に | とくに | especialmente | 2026-11-05 |
 | 〜ので | 〜ので | porque / ya que | 2026-11-05 |
+| 楽しい | たのしい | divertido | 2026-12-07 |
+| 〜日間 | 〜にちかん | durante … días | 2026-12-07 |
+| 3つ | みっつ | tres (cosas) | 2026-12-07 |
+| 少ししか〜ない | すこししか〜ない | solo un poco | 2026-12-07 |
 | 寒い | さむい | frío (clima) | 2026-12-05 |
 | 天気 | てんき | clima, tiempo | 2026-12-05 |
 | 美味しい | おいしい | rico, sabroso | 2026-12-05 |
@@ -132,6 +140,7 @@
 - Planes del día: oficina, volver a la tarde, clase de tenis (2026-11-05).
 - Tenis: empezó hace 3 años, juega ~2 veces por semana (2026-11-05).
 - Viaje a Japón: enero–febrero de 2018 y otro viaje en 2022 (2026-11-05).
+- Viaje reciente a EE. UU. (Texas: Dallas, San Antonio, Houston), del 30 de octubre al 10 de noviembre (2026-12-07).
 - Viaje futuro: quiere volver a Japón, caminar el Kumano Kodo; también Tokio, Kioto y Kamakura (2026-11-15).
 - Mejor ciudad: Kamakura (Gran Buda, santuarios), fue solo mientras su amigo iba a Disneylandia (2026-11-14).
 - Itinerario 2018: Tokio, Osaka, Kioto, Hokkaido (Sapporo, Hakodate), Morioka, Nikko, Hiroshima, Nagasaki; invierno; ramen y konbini (2026-11-14).
@@ -160,3 +169,4 @@
 - 2026-12-05 — Bloque 4 completo (ejercicios 1-3 correctos). Arranca bloque 5: comida.
 - 2026-12-05 — Bloque 5 (comida): bien 一番好きな食べ物はラーメンです. A reforzar: い-adj sin な (2.ª vez), pasado de い-adj, 〜たとき.
 - 2026-12-07 — Ejercicios del bloque 5 en pausa (pedidos por el usuario; los hará después). Bloque 6: viaje reciente a Estados Unidos, para contárselo a la sensei en clase hoy.
+- 2026-12-07 — Bloque 6 (viaje a Texas): contó destino y fechas. Bien: から〜まで, と para listar ciudades, に destino, 楽しかったです. A reforzar: 楽しいでした→楽しかったです, contador 3つの町, fechas sin の.
