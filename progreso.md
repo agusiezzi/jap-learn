@@ -74,6 +74,12 @@
 - **Contador de ciudades**: dijo `3町で見ました`; correcto `3つの町に行きました` / `3つの町を回りました`.
 - **Fechas con の**: dijo `10月の30日から11月の10日まで`; correcto `10月30日から11月10日まで` (sin の; 10日 = とおか).
 - **少しところ**: correcto `少ししか見ませんでした` o `少しのところ`; usó `見たことがある` (experiencia general) para algo concreto: usar `見ました`.
+- **Cantidad sin が**: dijo `2つがあります`; correcto `目的は2つありました` (la cantidad va directo antes del verbo).
+- **Enumerar con 1つ目/2つ目 + 〜ことでした**: dijo `1は… 2は…`; correcto `1つ目は家族に会うことでした`.
+- **Frase nominalizada**: dijo `一番楽しかったのことがありますは…を見ます`; correcto `一番楽しかったのは、…を見たことです` (pasado + のは/こと).
+- **それも / もう** (error recurrente, 5.ª vez): usados como «y además / también»; usar `それから` o poner `も` en el sustantivo: `アイスホッケーも見ました`.
+- **Compuestos con の**: `アメリカンのフットボール` → `アメリカンフットボール`.
+- **借りる / 泊まる**: `RVバンを取って` → `キャンピングカーを借りて`; `キャンピングに住んでいました` → `キャンピングカーで泊まりました` (住む = vivir; 泊まる = hospedarse).
 - Tendencia: `今日の朝` → más natural `今朝（けさ）`.
 
 ## Notas de pronunciación (posibles, por dictado)
@@ -95,6 +101,12 @@
 | 午後 | ごご | tarde (PM) | 2026-11-05 |
 | 特に | とくに | especialmente | 2026-11-05 |
 | 〜ので | 〜ので | porque / ya que | 2026-11-05 |
+| 目的 | もくてき | objetivo, propósito | 2026-12-07 |
+| 1つ目 / 2つ目 | ひとつめ / ふたつめ | el primero / el segundo | 2026-12-07 |
+| 借りる | かりる | alquilar, pedir prestado | 2026-12-07 |
+| 泊まる | とまる | alojarse, pasar la noche | 2026-12-07 |
+| キャンピングカー | キャンピングカー | autocaravana (RV) | 2026-12-07 |
+| 試合 | しあい | partido | 2026-12-07 |
 | 楽しい | たのしい | divertido | 2026-12-07 |
 | 〜日間 | 〜にちかん | durante … días | 2026-12-07 |
 | 3つ | みっつ | tres (cosas) | 2026-12-07 |
@@ -140,6 +152,7 @@
 - Planes del día: oficina, volver a la tarde, clase de tenis (2026-11-05).
 - Tenis: empezó hace 3 años, juega ~2 veces por semana (2026-11-05).
 - Viaje a Japón: enero–febrero de 2018 y otro viaje en 2022 (2026-11-05).
+- Texas, objetivos del viaje: ver a la familia y ver deportes (básquet lo más divertido, fútbol americano, hockey sobre hielo); viaje en autocaravana con la familia (2026-12-07).
 - Viaje reciente a EE. UU. (Texas: Dallas, San Antonio, Houston), del 30 de octubre al 10 de noviembre (2026-12-07).
 - Viaje futuro: quiere volver a Japón, caminar el Kumano Kodo; también Tokio, Kioto y Kamakura (2026-11-15).
 - Mejor ciudad: Kamakura (Gran Buda, santuarios), fue solo mientras su amigo iba a Disneylandia (2026-11-14).
@@ -170,3 +183,4 @@
 - 2026-12-05 — Bloque 5 (comida): bien 一番好きな食べ物はラーメンです. A reforzar: い-adj sin な (2.ª vez), pasado de い-adj, 〜たとき.
 - 2026-12-07 — Ejercicios del bloque 5 en pausa (pedidos por el usuario; los hará después). Bloque 6: viaje reciente a Estados Unidos, para contárselo a la sensei en clase hoy.
 - 2026-12-07 — Bloque 6 (viaje a Texas): contó destino y fechas. Bien: から〜まで, と para listar ciudades, に destino, 楽しかったです. A reforzar: 楽しいでした→楽しかったです, contador 3つの町, fechas sin の.
+- 2026-12-07 — Bloque 6, ronda 2: objetivos del viaje, deportes y autocaravana. A reforzar: それも→それから/も, 借りる/泊まる, 〜ことでした, cantidad sin が.
